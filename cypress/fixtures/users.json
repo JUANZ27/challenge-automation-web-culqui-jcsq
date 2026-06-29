@@ -1,0 +1,15 @@
+{
+  "validUser": {
+    "name": "Juan QA",
+    "email": "qa.automation.tiv.2026@mailinator.com",
+    "password": "Password123!"
+  },
+  "invalidUser": {
+    "email": "wrong_user_notexist@mailinator.com",
+    "password": "WrongPassword123"
+  },
+  "invalidEmail": {
+    "email": "invalid-email-format",
+    "password": "Password123!"
+  }
+}
